@@ -1,0 +1,13 @@
+{
+  "name": "BetterNSFWBypass",
+  "description": "Ported from a BetterDiscord plugin; requires manual mobile review.",
+  "authors": [
+    {
+      "name": "Unknown"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_badge_staff"
+  }
+}
